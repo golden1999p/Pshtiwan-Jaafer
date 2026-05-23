@@ -1,0 +1,6 @@
+{
+  "name": "Home Garden",
+  "description": "Kurdish gardening and landscaping service application with dynamic cost estimation and local flora care management in Sorani Kurdish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
